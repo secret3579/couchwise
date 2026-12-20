@@ -13,3 +13,5 @@ h2 { font-size: 1.25rem; margin: 32px 0 8px; }
 a { color: var(--accent); overflow-wrap: anywhere; }
 ul { padding-left: 1.2em; }
 nav { margin-top: 40px; font-size: 0.95rem; }
+.langs { font-size: 0.85rem; line-height: 1.7; color: var(--ink2); }
+.langs a, .langs strong { white-space: nowrap; }
